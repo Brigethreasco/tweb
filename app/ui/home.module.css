@@ -1,0 +1,19 @@
+.shape {
+  height: 0;
+  width: 0;
+  border-bottom: 30px solid black;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+}
+.title {
+  font-size: 1.1rem;        /* pequeño */
+  font-weight: 600;
+  display: inline;
+  padding: 0 6px;
+
+  /* resaltador negro debajo del texto */
+  background: linear-gradient(transparent 25%, #000 25%);
+}
+.title {
+  color: #2563eb; /* azul */
+}
